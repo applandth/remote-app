@@ -17,6 +17,15 @@ FFmpeg 8.1 (dist\windows\ffmpeg), LGPL build by BtbN
 Windows Terminal ConPTY (conpty.dll, OpenConsole.exe) 1.25
   MIT License, Copyright (c) Microsoft Corporation. https://github.com/microsoft/terminal
 
+ESP32 waker (dist\esp32\remote_waker.bin)
+  ESP-IDF 5.5.7, Copyright (c) Espressif Systems, Apache License 2.0: https://github.com/espressif/esp-idf
+  MicroLink 2.3.0 and the parts in it: dist\esp32\LICENSE-microlink.txt. It is not made by Tailscale.
+
+esptool 4.14.0 (dist\esp32\esptool.exe), Copyright (c) Espressif Systems and contributors
+  GNU General Public License version 2 or later: dist\esp32\LICENSE-esptool.txt
+  Source code: https://github.com/espressif/esptool/tree/v4.14.0
+  Remote starts it to write the waker's program to the board.
+
 Go modules built into the Remote programs: their license texts follow.
 
 
