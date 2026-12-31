@@ -22,6 +22,15 @@
 
 อุปกรณ์และค่าที่ตั้งไว้ยังอยู่ แต่ Terminal ที่เปิดค้างใน Remote จะถูกปิด
 
+## เข้าไม่ได้ ทำอย่างไร
+
+ทำที่คอมที่บ้าน เปิด **Remote Home** แล้วดูหัวข้อ **เข้าไม่ได้** ด้านล่าง
+
+- **ลืม PIN:** กดเริ่ม แล้วสแกน QR ด้วยมือถือเพื่อตั้ง PIN ใหม่
+- **แอปรหัส 6 หลักหายหรือเปลี่ยนมือถือ:** กดเริ่ม แล้วสแกน QR ใหม่ด้วย Google Authenticator รหัสเก่าจะใช้ไม่ได้ทันที
+- **มือถือหาย:** ทำข้อบน แล้วลบเครื่องนั้นใน Remote > ตั้งค่า > อุปกรณ์
+- **คอมไม่ตอบเลย:** ดูว่าคอมเปิดอยู่ ไม่ได้หลับ และ Tailscale ที่คอมยังล็อกอินอยู่
+
 ดูว่าแต่ละรุ่นมีอะไรใหม่ได้ที่ [Releases](https://github.com/applandth/remote-app/releases)
 
 ## แจ้งปัญหาหรือเสนอความเห็น
@@ -50,6 +59,15 @@ You need 64-bit Windows 10 or 11, an administrator account, a Tailscale account 
 2. Click **Check and update** and follow the steps.
 
 Your devices and settings stay. Terminals open in Remote are closed.
+
+**Locked out?**
+
+On the home PC open **Remote Home** and see **Locked out?** at the bottom.
+
+- **Forgot the PIN:** press Start, then scan the QR code with your phone to choose a new one.
+- **Lost the 6-digit codes, or a new phone:** press Start, then scan the new QR code with Google Authenticator. The old codes stop at once.
+- **Lost a phone:** do the step above, then remove that phone in Remote > Settings > Devices.
+- **The PC does not answer:** check that it is on, not asleep, and still signed in to Tailscale.
 
 **Report a problem or give feedback**
 
